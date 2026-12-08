@@ -1,146 +1,217 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T21:26:24.644Z",
+  "generatedAt": "2026-12-08T01:21:38.731Z",
   "events": [
+    {
+      "characterId": "1005b1",
+      "configType": "dps",
+      "candidateId": "2e400178b2ee",
+      "date": "2026-12-08T00:55:20.000Z",
+      "score": 1.5020657562259085,
+      "rank": 73,
+      "buildId": "ac08635cd00c",
+      "type": "new_best",
+      "previousScore": 1.3116455338415793,
+      "previousRank": 101
+    },
+    {
+      "characterId": "1501",
+      "configType": "dps",
+      "candidateId": "2c41d9a7125b",
+      "date": "2026-12-08T00:47:41.000Z",
+      "score": 1.6796902569990193,
+      "rank": 28,
+      "buildId": "bc7205a36f30",
+      "type": "new_best",
+      "previousScore": 1.5925050661767899,
+      "previousRank": 101
+    },
+    {
+      "characterId": "1502",
+      "configType": "dps",
+      "candidateId": "00859f7ca913",
+      "date": "2026-12-08T00:05:58.000Z",
+      "score": 1.6646060830388905,
+      "rank": 6,
+      "buildId": "67c9ff3d56e7",
+      "type": "new_best",
+      "previousScore": 1.5885528182275632,
+      "previousRank": 29
+    },
+    {
+      "characterId": "1204",
+      "configType": "dps",
+      "candidateId": "a6bec95445f2",
+      "date": "2026-12-07T23:37:25.000Z",
+      "score": 1.5088034662012917,
+      "rank": 33,
+      "buildId": "fe3e4ad88a37",
+      "type": "new_best",
+      "previousScore": 1.3999348820231279,
+      "previousRank": 101
+    },
+    {
+      "characterId": "1513",
+      "configType": "dps",
+      "candidateId": "194d3b4675a5",
+      "date": "2026-12-07T23:21:39.000Z",
+      "score": 1.7358240748667442,
+      "rank": 11,
+      "buildId": "d4c64d77ecd6",
+      "type": "new_best",
+      "previousScore": 1.5886774801070596,
+      "previousRank": 101
+    },
+    {
+      "characterId": "1503",
+      "configType": "heal",
+      "candidateId": "d50b54642e7e",
+      "date": "2026-12-07T21:28:52.000Z",
+      "score": 1.5060804259347442,
+      "rank": 15,
+      "buildId": "138acde4a9d4",
+      "type": "new_character",
+      "entryCount": 26293
+    },
     {
       "characterId": "1407",
       "configType": "dps",
-      "candidateId": "32d866ccd4d0",
       "date": "2026-12-07T19:58:09.000Z",
       "score": 1.8211917425042614,
       "rank": 9,
       "buildId": "23511a5ab9b5",
       "type": "new_best",
       "previousScore": 1.7553329053490068,
-      "previousRank": 33
+      "previousRank": 33,
+      "candidateId": "32d866ccd4d0"
     },
     {
       "characterId": "1306b1",
       "configType": "support",
-      "candidateId": "859e816ccdb9",
       "date": "2026-12-07T19:49:25.000Z",
       "score": 1.7386363470072983,
       "rank": 1,
       "buildId": "603de78b8285",
       "type": "new_best",
       "previousScore": 1.6931817350364873,
-      "previousRank": 3
+      "previousRank": 3,
+      "candidateId": "859e816ccdb9"
     },
     {
       "characterId": "1513",
       "configType": "dps",
-      "candidateId": "da83673e6bf0",
       "date": "2026-12-07T19:29:58.000Z",
       "score": 1.7061383872363152,
       "rank": 22,
       "buildId": "7cfaca590ad3",
       "type": "new_best",
       "previousScore": 1.4925209768321477,
-      "previousRank": 101
+      "previousRank": 101,
+      "candidateId": "da83673e6bf0"
     },
     {
       "characterId": "1510",
       "configType": "dps",
-      "candidateId": "29a74d6341fc",
       "date": "2026-12-07T19:08:16.000Z",
       "score": 1.6522476408552187,
       "rank": 18,
       "buildId": "5458fadcd5a9",
       "type": "new_best",
       "previousScore": 1.5910818178664723,
-      "previousRank": 73
+      "previousRank": 73,
+      "candidateId": "29a74d6341fc"
     },
     {
       "characterId": "1204",
       "configType": "dps",
-      "candidateId": "07542a78d5a3",
       "date": "2026-12-07T17:56:17.000Z",
       "score": 1.5227788135063938,
       "rank": 26,
       "buildId": "ddee05ea09d6",
       "type": "new_best",
       "previousScore": 1.4764861284251385,
-      "previousRank": 59
+      "previousRank": 59,
+      "candidateId": "07542a78d5a3"
     },
     {
       "characterId": "1511",
       "configType": "dps",
-      "candidateId": "899a294aa77c",
       "date": "2026-12-07T17:33:45.000Z",
       "score": 1.665982095853741,
       "rank": 27,
       "buildId": "532f9d3a24eb",
       "type": "new_character",
-      "entryCount": 33731
+      "entryCount": 33731,
+      "candidateId": "899a294aa77c"
     },
     {
       "characterId": "1405",
       "configType": "dps",
-      "candidateId": "6ee70386c7aa",
       "date": "2026-12-07T16:57:16.000Z",
       "score": 1.697049412746766,
       "rank": 11,
       "buildId": "cf0b665e65dc",
       "type": "new_best",
       "previousScore": 1.6430261638753474,
-      "previousRank": 27
+      "previousRank": 27,
+      "candidateId": "6ee70386c7aa"
     },
     {
       "characterId": "1506",
       "configType": "dps",
-      "candidateId": "adf03ba7bfbe",
       "date": "2026-12-07T16:29:28.000Z",
       "score": 1.8455358978482672,
       "rank": 34,
       "buildId": "4e7d10b22b55",
       "type": "new_best",
       "previousScore": 1.779722680208999,
-      "previousRank": 101
+      "previousRank": 101,
+      "candidateId": "adf03ba7bfbe"
     },
     {
       "characterId": "1014",
       "configType": "dps",
-      "candidateId": "9f61e6585e80",
       "date": "2026-12-07T15:04:23.000Z",
       "score": 1.5839713138256182,
       "rank": 68,
       "buildId": "a0a9d87ff74b",
       "type": "new_character",
-      "entryCount": 31395
+      "entryCount": 31395,
+      "candidateId": "9f61e6585e80"
     },
     {
       "characterId": "1005b1",
       "configType": "dps",
-      "candidateId": "34cb63a1f53f",
       "date": "2026-12-07T14:58:55.000Z",
       "score": 1.6678464253051635,
       "rank": 9,
       "buildId": "3bd79ee7998b",
       "type": "new_character",
-      "entryCount": 40984
+      "entryCount": 40984,
+      "candidateId": "34cb63a1f53f"
     },
     {
       "characterId": "1510",
       "configType": "dps",
-      "candidateId": "2e971b797b09",
       "date": "2026-12-07T14:00:05.000Z",
       "score": 1.634295947608361,
       "rank": 30,
       "buildId": "1bfd31c205a4",
       "type": "new_best",
       "previousScore": 1.5598952293187331,
-      "previousRank": 101
+      "previousRank": 101,
+      "candidateId": "2e971b797b09"
     },
     {
       "characterId": "1313",
       "configType": "support",
-      "candidateId": "f48363b9d4be",
       "date": "2026-12-07T13:43:23.000Z",
       "score": 1.5042373135688434,
       "rank": 95,
       "buildId": "a79378519216",
       "type": "new_character",
-      "entryCount": 43074
+      "entryCount": 43074,
+      "candidateId": "f48363b9d4be"
     },
     {
       "characterId": "1308",
@@ -3298,101 +3369,6 @@
       "previousScore": 1.884689666529588,
       "previousRank": 8,
       "candidateId": "d95c4eeb0b69"
-    },
-    {
-      "characterId": "1501",
-      "configType": "dps",
-      "date": "2026-12-01T00:31:39.000Z",
-      "score": 1.7147671657383072,
-      "rank": 12,
-      "buildId": "383d2cbc4a4e",
-      "type": "new_best",
-      "previousScore": 1.6004501198109513,
-      "previousRank": 100,
-      "candidateId": "5f986a70f50a"
-    },
-    {
-      "characterId": "1507",
-      "configType": "dps",
-      "date": "2026-12-01T00:23:35.000Z",
-      "score": 1.5817640203652354,
-      "rank": 56,
-      "buildId": "fa6806973c2d",
-      "type": "new_character",
-      "entryCount": 59387,
-      "candidateId": "68a8085f9102"
-    },
-    {
-      "characterId": "1508",
-      "configType": "dps",
-      "date": "2026-12-01T00:20:13.000Z",
-      "score": 1.5853840787191567,
-      "rank": 17,
-      "buildId": "69179bb0c206",
-      "type": "new_best",
-      "previousScore": 1.4977830071862688,
-      "previousRank": 57,
-      "candidateId": "267059139c89"
-    },
-    {
-      "characterId": "1015",
-      "configType": "dps",
-      "date": "2026-11-30T23:53:23.000Z",
-      "score": 1.6241495029414268,
-      "rank": 60,
-      "buildId": "308cde07513b",
-      "type": "new_best",
-      "previousScore": 1.5605914737605135,
-      "previousRank": 189,
-      "candidateId": "127034f3c110"
-    },
-    {
-      "characterId": "1409",
-      "configType": "dps",
-      "date": "2026-11-30T23:48:05.000Z",
-      "score": 1.5214853455435529,
-      "rank": 56,
-      "buildId": "688c06a928d5",
-      "type": "new_best",
-      "previousScore": 1.498172067491154,
-      "previousRank": 74,
-      "candidateId": "8bca384cccca"
-    },
-    {
-      "characterId": "1107",
-      "configType": "dps",
-      "date": "2026-11-30T23:46:40.000Z",
-      "score": 1.5894018401008698,
-      "rank": 15,
-      "buildId": "5af21f3f7a70",
-      "type": "new_best",
-      "previousScore": 1.4905665044615706,
-      "previousRank": 33,
-      "candidateId": "5e376945f6fe"
-    },
-    {
-      "characterId": "1308",
-      "configType": "dps",
-      "date": "2026-11-30T23:46:40.000Z",
-      "score": 1.7589198239392017,
-      "rank": 5,
-      "buildId": "0e1d64e02380",
-      "type": "new_best",
-      "previousScore": 1.6682739965553335,
-      "previousRank": 41,
-      "candidateId": "b3d86072dd59"
-    },
-    {
-      "characterId": "1511",
-      "configType": "dps",
-      "date": "2026-11-30T21:32:01.000Z",
-      "score": 1.6141681855806218,
-      "rank": 74,
-      "buildId": "75223ba53a0b",
-      "type": "new_best",
-      "previousScore": 1.583746660875049,
-      "previousRank": 122,
-      "candidateId": "966c93cce856"
     }
   ]
 }
