@@ -1,0 +1,1 @@
+self.onmessage=async e=>{let{id:t,bitmap:n}=e.data,r=null;try{let e=new OffscreenCanvas(n.width,n.height),t=e.getContext(`2d`);t&&(t.drawImage(n,0,0),r=await e.convertToBlob({type:`image/png`}))}catch{r=null}finally{n.close()}let i={id:t,blob:r};self.postMessage(i)};
